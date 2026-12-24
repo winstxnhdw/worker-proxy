@@ -6,9 +6,9 @@
     "test": "bun test --watch"
   },
   "dependencies": {
-    "@hono/swagger-ui": "^0.6.3",
-    "@hono/zod-openapi": "^1.6.4",
-    "hono": "^5.0.3",
+    "@hono/swagger-ui": "^0.6.4",
+    "@hono/zod-openapi": "^1.6.5",
+    "hono": "^5.0.4",
     "tslib": "^2.9.1",
     "zod": "^4.6.7"
   },
@@ -17,6 +17,6 @@
     "@cloudflare/workers-types": "5.20261217.1",
     "bun-types": "1.5.0",
     "typescript": "7.1.2",
-    "wrangler": "4.176.0"
+    "wrangler": "4.176.1"
   }
 }
